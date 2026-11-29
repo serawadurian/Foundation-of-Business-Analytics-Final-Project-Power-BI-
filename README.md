@@ -19,6 +19,6 @@ Same day delivery possess the highest profit.
 
 # Power BI Sales Dashboard
 
-## Dashboard Overview
+## Dashboard Preview
 
-![Dashboard Overview](C:\Users\60116\Documents\Kerja\Portfolio\Power BI final project.png)
+![Power BI Dashboard](Power%20BI%20final%20project.png)
