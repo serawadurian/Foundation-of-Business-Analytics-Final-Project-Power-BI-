@@ -17,7 +17,7 @@ Anna Andreadi has the highest number of total customers.
 Question 5: Which SHIPPING MODE has highest PROFIT in CLEVELAND city? 
 Same day delivery possess the highest profit.
 
-# Power BI Sales Dashboard
+# Power BI Final Project
 
 ## Dashboard Preview
 
