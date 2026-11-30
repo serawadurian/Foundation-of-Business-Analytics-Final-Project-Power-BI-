@@ -22,8 +22,6 @@ Customer Analysis: Anna Andreadi had the highest total number of customers.
 
 Profitability: Same Day shipping mode generated the highest profit in Cleveland.
 
-# Power BI Final Project
-
 ### Dashboard Preview
 
 ![Power BI Dashboard](Power%20BI%20final%20project.png)
