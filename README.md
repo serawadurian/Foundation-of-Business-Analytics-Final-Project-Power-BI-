@@ -1,24 +1,29 @@
-# Foundation-of-Business-Analytics-Final-Project-Power-BI-
-After learning the fundamental concepts in Power BI software, few data samples given to practice the understanding of learned materials.
+# Foundation-of-Business-Analytics
+## Final-Project-Power-BI
 
-Some insights that has been gathered from the project was based on a few questions.
-Question 1: For sales person CHUCK MAGEE, how much total sales he has made? 
-Chuck Magee made total sales of $678.78K
 
-Question 2: How many RETURNED orders were observed in FLORIDA state? 
-11 returned orders in Florida States
+Tools: Power BI, DAX, Power Query
 
-Question 3: In CENTRAL region, which SUB-CAT has highest sales?
-Chairs is the highest. 
+### Project Overview
+This project was completed as part of a fundamental Power BI learning course. Using provided sample data, I practised the basic concepts of Power BI, including data analysis, visualisation, and the use of interactive dashboards to answer business-related questions.
 
-Question 4: Which SALES PERSON has highest number of TOTAL CUSTOEMRS? 
-Anna Andreadi has the highest number of total customers. 
 
-Question 5: Which SHIPPING MODE has highest PROFIT in CLEVELAND city? 
-Same day delivery possess the highest profit.
+### Key Insights
+
+Through the analysis, I explored sales performance, order returns, customer distribution, and profitability.
+
+Sales Performance: Chuck Magee generated total sales of $678.78K.
+
+Order Returns: A total of 11 returned orders were recorded in Florida.
+
+Product Sales: Chairs recorded the highest sales among sub-categories in the Central region.
+
+Customer Analysis: Anna Andreadi had the highest total number of customers.
+
+Profitability: Same Day shipping mode generated the highest profit in Cleveland.
 
 # Power BI Final Project
 
-## Dashboard Preview
+### Dashboard Preview
 
 ![Power BI Dashboard](Power%20BI%20final%20project.png)
